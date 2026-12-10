@@ -47,7 +47,7 @@ A configuration-driven workflow for processing submissions across portals with d
 Built and maintained TypeScript and Playwright extraction scripts for university websites — 37 scripts, with updates contributed across 72 universities, generated files reviewed through QC before CRM import.
 
 ### [Education Partner Priority Dashboard](https://www.mohammed-khaleelullah.in/projects/partner-priority-dashboard/)
-A solo hackathon-winning prototype for exploring education partner records through filters, charts, and a searchable table. Designed the architecture and business rules, then reviewed and refined AI-generated code. A [public retail mockup](https://www.mohammed-khaleelullah.in/projects/retail-operations-dashboard/) demonstrates the concept using sample data.
+A solo hackathon-winning prototype for exploring education partner records through filters, charts, and a searchable table. Designed the architecture and business rules, then reviewed and refined AI-generated code. A [public retail mockup](https://www.mohammed-khaleelullah.in/projects/retail-operations-dashboard/) demonstrates the concept using sample data,So that i would avoid company's personal data.
 
 ### [University Entry Requirement Monitoring](https://www.mohammed-khaleelullah.in/projects/entry-requirement-monitoring/)
 Supported a colleague-led monitoring workflow through script maintenance, quality checks, documentation, scheduled checkpoints, and data updates.
